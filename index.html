@@ -5,18 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Onlysport Center · Entrenamiento funcional en Aguilar de la Frontera</title>
 <meta name="description" content="Centro de entrenamiento funcional en grupos reducidos en Aguilar de la Frontera (Córdoba) desde 2014. Sesiones de 1 hora con entrenador, turnos de mañana y tarde y entrenamiento personal.">
-<meta name="theme-color" content="#0E0E0D">
+<meta name="theme-color" content="#0A0A0A">
 <link rel="icon" type="image/png" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Onlysport Center · Entrenamiento funcional">
+<meta property="og:title" content="Onlysport Center · Entrena de verdad">
 <meta property="og:description" content="Entrenamiento funcional en grupos reducidos en Aguilar de la Frontera desde 2014.">
 <meta property="og:url" content="https://onlysportcenter.es/">
 <meta property="og:image" content="https://onlysportcenter.es/icons/icon-512.png">
 <link rel="canonical" href="https://onlysportcenter.es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700&display=swap">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json" id="ldjson">{
  "@context":"https://schema.org","@type":"ExerciseGym","name":"Onlysport Center",
  "description":"Entrenamiento funcional en grupos reducidos desde 2014.",
@@ -32,357 +33,468 @@
   {"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Friday"],"opens":"17:30","closes":"19:30"}]
 }</script>
 <style>
-/* Web de una página: cabecera fija · portada oscura con la llama · secciones en columna de 1120px · bloques de color solo donde hay información (turnos) */
+html,body{background:#0A0A0A}
+/* Onlysport · «Entrena de verdad»: tipografía condensada gigante, la llama del logo como luz, un solo acento ámbar.
+   Secciones oscuras y claras que se montan como hojas (esquinas redondeadas que solapan). */
 :root{
-  --ink:#0E0E0D; --paper:#FFFFFF; --bone:#F3F1EC; --bone-2:#E9E6DF; --line:#DAD6CD; --muted:#5E5B55; --soft:#8A867E;
-  --g1:#2F5D8A; --g1s:#E3EBF3; --g2:#6B7A2E; --g2s:#ECEFDD; --g3:#9A4B2E; --g3s:#F4E5DE; --g4:#555; --g4s:#EEE;
-  --wa:#1F8F4E;
-  --f-display:"Poppins","Avenir Next",system-ui,sans-serif;
+  --bg:#0A0A0A; --bg-2:#141413; --fg:#F2EFE8; --fg-80:rgba(242,239,232,.8); --fg-60:rgba(242,239,232,.62); --fg-40:rgba(242,239,232,.42); --fg-12:rgba(242,239,232,.12);
+  --paper:#F3F1EC; --paper-2:#E9E6DF; --ink:#0E0E0D; --muted:#5A5751; --line:#D9D5CC;
+  --amber:#F2AA3C; --amber-ink:#121212;
+  --g1:#2F5D8A; --g1s:#E3EBF3; --g2:#5E6B23; --g2s:#ECEFDD; --g3:#9A4B2E; --g3s:#F4E5DE; --g4:#4D4D4D; --g4s:#E8E8E6;
+  --f-display:"Anton","Oswald","Arial Narrow",Impact,sans-serif;
   --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --w:1120px;
+  --ease-out:cubic-bezier(.16,1,.3,1); --ease-reveal:cubic-bezier(.25,.1,.25,1);
+  --w:1240px; --gut:clamp(20px,4vw,56px);
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--f-body)}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px;overflow-x:clip}
+body{margin:0;color:var(--fg);font:400 17px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+::selection{background:rgba(242,170,60,.35)}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-.015em}
 p{margin:0}
-.wrap{max-width:var(--w);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:12px;font-weight:700;font-size:.98rem;text-decoration:none;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer;font-family:inherit}
-.btn:hover{filter:brightness(1.15)}
-.btn.line{background:transparent;color:inherit;border-color:currentColor}
-.btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
-.btn svg{width:19px;height:19px;flex:0 0 auto}
-:focus-visible{outline:3px solid var(--g1);outline-offset:3px;border-radius:6px}
+h1,h2,h3{margin:0;font-weight:400}
+.wrap{max-width:var(--w);margin:0 auto;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:8px}
+[hidden]{display:none!important}
 
-/* Cabecera */
-.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
-.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
-.brand .m{width:34px;height:34px;border-radius:9px;background:var(--ink);color:#fff;display:grid;place-items:center}
-.brand .m svg{height:23px;width:auto}
-.brand b{font-family:var(--f-display);font-weight:700;font-size:1.08rem;line-height:1}
-.brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:3px}
-.nav{display:flex;gap:4px}
-.nav a{text-decoration:none;font-weight:600;font-size:.94rem;padding:8px 12px;border-radius:8px;color:var(--muted)}
-.nav a:hover{color:var(--ink);background:var(--bone)}
-.top .btn{padding:9px 14px;font-size:.9rem}
-.menu-btn{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;cursor:pointer}
+/* Grano: une las superficies y quita el aspecto plano */
+.grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* Etiquetas y botones */
+.label{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--fg-60)}
+.label::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--amber)}
+.light .label{color:var(--muted)}
+.idx{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--fg-40);display:flex;align-items:center;gap:14px}
+.idx::after{content:"";width:64px;height:1px;background:currentColor;opacity:.6}
+.light .idx{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border-radius:999px;font:600 15px/1 var(--f-body);letter-spacing:.01em;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .25s var(--ease-out),background-color .25s,color .25s,border-color .25s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px;flex:0 0 auto}
+.btn-amber{background:var(--amber);color:var(--amber-ink)}
+.btn-amber:hover{background:#FFBC52}
+.btn-ghost{border-color:var(--fg-12);color:var(--fg);background:rgba(242,239,232,.04)}
+.btn-ghost:hover{border-color:var(--fg-40)}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:#2A2A28}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.btn .arr{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.12);margin-right:-12px;transition:transform .3s var(--ease-out)}
+.btn:hover .arr{transform:translateX(2px) rotate(-45deg)}
+
+/* Navegación flotante */
+.top{position:fixed;top:0;left:0;right:0;z-index:40;padding:16px max(var(--gut),env(safe-area-inset-left,0px)) 0;pointer-events:none}
+.top .bar{max-width:var(--w);margin:0 auto;display:flex;align-items:center;gap:12px;pointer-events:auto}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;color:var(--fg)}
+.brand .m{width:44px;height:44px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;flex:0 0 auto}
+.brand .m svg{height:26px;width:auto}
+.brand b{font:400 20px/1 var(--f-display);letter-spacing:.04em;text-transform:uppercase}
+.brand small{display:block;font-size:10px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--fg-60);margin-top:4px}
+.nav{display:flex;gap:2px;padding:5px;border-radius:999px;background:rgba(20,20,19,.72);border:1px solid var(--fg-12);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3)}
+.nav a{text-decoration:none;font-size:14px;font-weight:500;color:var(--fg-80);padding:9px 16px;border-radius:999px;transition:background-color .2s,color .2s}
+.nav a:hover{color:var(--fg);background:rgba(242,239,232,.08)}
+.top .btn{min-height:44px;padding:10px 20px;font-size:14px}
+.menu-btn{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--fg-12);background:rgba(20,20,19,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--fg);align-items:center;justify-content:center;cursor:pointer}
 .menu-btn svg{width:20px;height:20px}
-@media (max-width:860px){
-  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:8px max(20px,env(safe-area-inset-left,0px)) 16px}
-  .nav.abierto{display:flex}
-  .nav a{padding:12px 4px;font-size:1.05rem;border-bottom:1px solid var(--bone-2);border-radius:0}
+.menu-btn path{transition:transform .3s var(--ease-out);transform-origin:12px 12px}
+.menu-btn[aria-expanded="true"] .l1{transform:translateY(4px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] .l2{transform:translateY(-4px) rotate(-45deg)}
+.top.scrolled .brand b,.top.scrolled .brand small{opacity:0;transition:opacity .3s}
+@media (max-width:900px){
+  .nav{position:fixed;left:12px;right:12px;top:72px;flex-direction:column;gap:0;padding:10px;border-radius:24px;background:rgba(14,14,13,.96);opacity:0;transform:translateY(-8px);visibility:hidden;transition:opacity .25s,transform .3s var(--ease-out),visibility 0s .3s}
+  .nav.abierto{opacity:1;transform:none;visibility:visible;transition:opacity .25s,transform .3s var(--ease-out)}
+  .nav a{font:400 30px/1 var(--f-display);text-transform:uppercase;letter-spacing:.02em;padding:16px 14px;border-radius:14px;color:var(--fg)}
   .menu-btn{display:inline-flex}
   .top .btn .txt{display:none}
-  .top .btn{padding:9px 11px}
+  .top .btn{width:44px;padding:0}
 }
 
 /* Portada */
-.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:center;padding-block:clamp(56px,9vw,112px) clamp(40px,6vw,72px)}
-.hero .eyebrow{color:#B9B5AC}
-.hero h1{font-size:clamp(2.3rem,6.2vw,4.6rem);font-weight:800;line-height:1.02;margin:14px 0 20px}
-.hero h1 em{font-style:normal;color:#B9B5AC}
-.hero p.lead{font-size:clamp(1.05rem,1.6vw,1.2rem);color:#D9D6CF;max-width:46ch}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero .flame{justify-self:center;color:#fff;opacity:.95}
-.hero .flame svg{height:clamp(220px,34vw,420px);width:auto}
-.facts{border-top:1px solid #2A2A28}
-.facts .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding-block:0}
-.fact{padding:22px 0;display:flex;flex-direction:column;gap:2px}
-.fact+.fact{border-left:1px solid #2A2A28;padding-left:24px}
-.fact b{font-family:var(--f-display);font-size:1.5rem;font-weight:700;white-space:nowrap}
-.fact span{color:#B9B5AC;font-size:.92rem}
-@media (max-width:760px){
-  .hero .wrap{grid-template-columns:1fr;gap:10px}
-  .hero .flame{position:absolute;right:-40px;top:24px;opacity:.10}
-  .hero .flame svg{height:340px}
-  .facts .wrap{grid-template-columns:1fr}
-  .fact+.fact{border-left:0;border-top:1px solid #2A2A28;padding-left:0}
-  .fact{padding:16px 0;flex-direction:row;align-items:baseline;gap:10px}
+.hero{position:relative;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;overflow:hidden;isolation:isolate;background:var(--bg)}
+.hero .light-fx{position:absolute;inset:0;z-index:-2;background:
+  radial-gradient(60% 55% at 78% 70%,rgba(242,170,60,.16),transparent 70%),
+  radial-gradient(40% 40% at 82% 85%,rgba(242,120,40,.10),transparent 70%)}
+.hero .flame{position:absolute;z-index:-1;right:clamp(-120px,-2vw,0px);bottom:-6%;height:118%;color:var(--amber);opacity:.22;pointer-events:none;
+  -webkit-mask-image:linear-gradient(to top,#000 0%,rgba(0,0,0,.55) 45%,transparent 92%);mask-image:linear-gradient(to top,#000 0%,rgba(0,0,0,.55) 45%,transparent 92%);animation:flame-in 2.2s var(--ease-out) .2s both}
+.hero .flame svg{height:100%;width:auto}
+.hero .inner{flex:1;display:flex;flex-direction:column;padding-top:clamp(110px,15vh,150px);padding-bottom:max(36px,env(safe-area-inset-bottom,0px))}
+.hero h1{margin-top:auto;font:400 clamp(70px,19.5vw,250px)/.84 var(--f-display);text-transform:uppercase;letter-spacing:-.005em;color:var(--fg)}
+.ml{display:block;overflow:hidden;padding:.03em .1em 0;margin:-.03em -.1em 0}
+.ml>span{display:block}
+.hero h1 .dot{color:var(--amber)}
+.hero .bottom{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 48px;align-items:end;margin-top:clamp(28px,4.4vh,48px);padding-top:clamp(22px,3vh,30px);border-top:1px solid var(--fg-12)}
+.hero .lede{font-size:clamp(16px,1.35vw,19px);line-height:1.55;color:var(--fg-80);max-width:34rem}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.stats{display:flex;gap:0}
+.stat{padding:0 28px;display:flex;flex-direction:column;gap:6px;border-left:1px solid var(--fg-12)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{font:400 clamp(30px,2.8vw,44px)/1 var(--f-display);letter-spacing:.01em;white-space:nowrap}
+.stat span{font-size:13px;color:var(--fg-60);line-height:1.35;max-width:15ch}
+@media (max-width:980px){.hero .bottom{grid-template-columns:1fr}.stats{flex-wrap:wrap}}
+@media (max-width:560px){
+  .hero .flame{right:-38%;height:92%;bottom:6%;opacity:.2}
+  .hero .label{font-size:11px;letter-spacing:.16em}
+  .hero .cta .btn{flex:1 1 100%}
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stat{padding:0 12px}.stat b{font-size:26px}.stat span{font-size:12px}
 }
+@media (max-height:760px) and (min-width:981px){.hero h1{font-size:clamp(66px,26vh,210px)}}
+
+/* Entrada (con estado final visible si algo falla) */
+.appear{animation-duration:1.05s;animation-fill-mode:both;animation-timing-function:var(--ease-out);animation-delay:var(--d,.08s)}
+.appear--soft{animation-name:in-soft}.appear--scale{animation-name:in-scale}.appear--btn{animation-name:in-btn}.appear--fade{animation-name:in-fade}
+.ml>span.appear{animation-name:in-mask;animation-duration:1.1s}
+.appear.is-in{animation:none;opacity:1;transform:none}
+@keyframes in-soft{from{opacity:0;transform:translateY(16px)}}
+@keyframes in-scale{from{opacity:0;transform:scale(.86)}}
+@keyframes in-btn{from{opacity:0;transform:translateY(18px) scale(.95)}}
+@keyframes in-fade{from{opacity:0}}
+@keyframes in-mask{from{transform:translateY(112%)}}
+@keyframes flame-in{from{opacity:0;transform:translateY(6%) scale(1.04)}}
+
+/* Banda de material (marquesina) */
+.band{background:var(--amber);color:var(--amber-ink);overflow:hidden;padding:clamp(14px,2vw,22px) 0;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.band .track{display:flex;width:max-content;animation:marquee 46s linear infinite}
+.band .group{display:flex;align-items:center;flex:none;white-space:nowrap;font:400 clamp(40px,7vw,104px)/1 var(--f-display);text-transform:uppercase;letter-spacing:.005em}
+.band .group span{display:inline-flex;align-items:center}
+.band .group i{display:inline-block;width:.32em;height:.32em;margin:0 .45em;background:var(--amber-ink);border-radius:50%;transform:translateY(-.04em)}
+@keyframes marquee{to{transform:translateX(-50%)}}
 
 /* Secciones */
-section.s{padding-block:clamp(56px,8vw,96px)}
-section.s.alt{background:var(--bone)}
-.s-head{display:flex;flex-direction:column;gap:10px;max-width:640px;margin-bottom:34px}
-.s-head h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:700;line-height:1.1}
-.s-head p{color:var(--muted);font-size:1.06rem}
+section.s{position:relative;padding-block:clamp(88px,12vw,160px)}
+.dark{background:var(--bg);color:var(--fg)}
+.light{background:var(--paper);color:var(--ink)}
+.sheet{border-radius:clamp(28px,4vw,48px) clamp(28px,4vw,48px) 0 0;margin-top:clamp(-48px,-4vw,-28px);z-index:2}
+.s-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:28px 64px;align-items:end;margin-bottom:clamp(40px,6vw,72px)}
+.s-head .idx{grid-column:1/-1}
+.s-head h2{font:400 clamp(48px,7.4vw,112px)/.88 var(--f-display);text-transform:uppercase;letter-spacing:.002em}
+.s-head p{font-size:17px;color:var(--fg-60)}
+.light .s-head p{color:var(--muted)}
+.s-head h2 .soft{color:var(--fg-40)}
+.light .s-head h2 .soft{color:#A39F96}
+@media (max-width:860px){.s-head{grid-template-columns:1fr}}
+
+/* Revelado al hacer scroll */
+.js [data-reveal]{opacity:0;transform:translate3d(0,var(--y,30px),0);transition:opacity var(--dur,.8s) var(--ease-reveal) var(--d,0s),transform var(--dur,.8s) var(--ease-reveal) var(--d,0s)}
+.js [data-reveal].is-in{opacity:1;transform:none}
 
 /* Entrenamiento */
-.ent{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
-.puntos{display:flex;flex-direction:column;gap:22px}
-.punto{display:grid;grid-template-columns:44px 1fr;gap:14px}
-.punto .ic{width:44px;height:44px;border-radius:12px;background:var(--bone);display:grid;place-items:center}
-.punto .ic svg{width:22px;height:22px}
-.punto h3{font-size:1.1rem;font-weight:600;margin-bottom:2px}
-.punto p{color:var(--muted)}
-.material{background:var(--ink);color:#fff;border-radius:20px;padding:28px}
-.material h3{font-size:1.25rem;font-weight:600;margin-bottom:6px}
-.material>p{color:#B9B5AC;margin-bottom:18px}
-.material ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.material li{border:1px solid #33322F;border-radius:12px;padding:11px 13px;display:flex;flex-direction:column}
-.material li b{font-weight:600}
-.material li small{color:#9C988F;font-size:.82rem}
-.personal{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 22px;border-radius:16px;border:1.5px solid var(--ink)}
-.personal b{font-family:var(--f-display);font-size:1.15rem}
-.personal p{color:var(--muted)}
-@media (max-width:860px){.ent{grid-template-columns:1fr}}
-@media (max-width:420px){.material ul{grid-template-columns:1fr}}
+.metodo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,6vw,96px);align-items:start}
+.lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--fg-12)}
+.lista li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid var(--fg-12)}
+.lista .n{font:400 22px/1.2 var(--f-display);color:var(--amber);letter-spacing:.04em}
+.lista h3{font:600 21px/1.25 var(--f-body);letter-spacing:-.01em;margin-bottom:6px}
+.lista p{color:var(--fg-60);font-size:16px}
+.lado{display:flex;flex-direction:column;gap:16px;position:sticky;top:108px}
+.card{border-radius:28px;padding:clamp(24px,3vw,34px);background:var(--bg-2);border:1px solid var(--fg-12)}
+.card h3{font:400 30px/1 var(--f-display);text-transform:uppercase;letter-spacing:.01em;margin-bottom:8px}
+.card>p{color:var(--fg-60);margin-bottom:20px}
+.equipo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0}
+.equipo div{padding:13px 0;border-top:1px solid var(--fg-12)}
+.equipo div:nth-child(odd){padding-right:14px}
+.equipo dt{font-weight:600;font-size:15.5px}
+.equipo dd{margin:0;color:var(--fg-40);font-size:13.5px}
+.card.personal{background:var(--fg);color:var(--ink);border:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.card.personal h3{margin-bottom:4px}
+.card.personal p{color:var(--muted);margin:0;max-width:30ch}
+@media (max-width:900px){.metodo{grid-template-columns:1fr}.lado{position:static}}
+@media (max-width:420px){.equipo{grid-template-columns:1fr}.equipo div:nth-child(odd){padding-right:0}}
 
 /* Turnos */
-.leyenda{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:16px;font-size:.92rem;color:var(--muted)}
-.leyenda span{display:inline-flex;align-items:center;gap:8px}
-.leyenda i{width:14px;height:14px;border-radius:4px;display:inline-block}
-.grid-wrap{overflow-x:auto;border-radius:16px;border:1px solid var(--line);background:#fff}
-table.cuadrante{border-collapse:collapse;width:100%;min-width:520px;table-layout:fixed}
-.cuadrante th,.cuadrante td{border-bottom:1px solid var(--bone-2);padding:8px;text-align:center;vertical-align:middle}
-.cuadrante thead th{font-family:var(--f-display);font-weight:600;font-size:.95rem;padding:14px 8px;background:var(--bone)}
+.leyenda{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.leyenda span{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:500;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px 8px 10px}
+.leyenda i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.grid-wrap{overflow-x:auto;border-radius:28px;background:#fff;border:1px solid var(--line);box-shadow:0 4px 24px rgba(14,14,13,.05)}
+table.cuadrante{border-collapse:collapse;width:100%;min-width:560px;table-layout:fixed}
+.cuadrante th,.cuadrante td{border-bottom:1px solid var(--paper-2);padding:9px;text-align:center;vertical-align:middle}
+.cuadrante thead th{font:400 18px/1 var(--f-display);text-transform:uppercase;letter-spacing:.04em;padding:20px 8px 18px;color:var(--ink);border-bottom:1px solid var(--line)}
 .cuadrante thead th small{display:none}
-.cuadrante th.hora{width:76px;font-family:var(--f-display);font-weight:700;font-size:1rem;font-variant-numeric:tabular-nums;text-align:left;padding-left:16px}
+.cuadrante th.hora{width:96px;font:400 22px/1 var(--f-display);letter-spacing:.02em;font-variant-numeric:tabular-nums;text-align:left;padding-left:24px}
+.cuadrante thead th.hora{font-size:12px;font-family:var(--f-body);font-weight:600;letter-spacing:.18em;color:var(--muted)}
 .cuadrante tr:last-child td,.cuadrante tr:last-child th{border-bottom:0}
-.slot{display:block;border-radius:9px;padding:9px 6px;font-weight:700;font-size:.9rem;line-height:1.15}
-.slot small{display:block;font-weight:600;font-size:.72rem;opacity:.8}
+.slot{display:block;border-radius:14px;padding:11px 6px;font-weight:700;font-size:15px;line-height:1.1;transition:transform .2s var(--ease-out)}
+.slot:hover{transform:translateY(-2px)}
+.slot small{display:block;font-weight:600;font-size:11.5px;opacity:.75;margin-top:2px}
 .g1{background:var(--g1s);color:var(--g1)} .g2{background:var(--g2s);color:var(--g2)} .g3{background:var(--g3s);color:var(--g3)} .g4{background:var(--g4s);color:var(--g4)}
 .leyenda .g1{background:var(--g1)} .leyenda .g2{background:var(--g2)} .leyenda .g3{background:var(--g3)} .leyenda .g4{background:var(--g4)}
-.turnos-lista{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
-.tl{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-.tl .n{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-family:var(--f-display);font-weight:700;flex:0 0 auto}
-.tl b{font-variant-numeric:tabular-nums}
-.tl span{display:block;color:var(--muted);font-size:.88rem}
-.nota{margin-top:16px;color:var(--muted);font-size:.95rem}
+.turnos-lista{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
+.tl{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px}
+.tl .n{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font:400 20px/1 var(--f-display);flex:0 0 auto}
+.tl b{font-weight:700;font-variant-numeric:tabular-nums}
+.tl span{display:block;color:var(--muted);font-size:14px}
+.nota{margin-top:22px;color:var(--muted);font-size:15px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.nota b{color:var(--ink)}
 @media (max-width:600px){
   table.cuadrante{min-width:0}
-  .cuadrante thead th{font-size:0;padding:12px 2px}
-  .cuadrante thead th small{display:block;font-size:.88rem}
-  .cuadrante th.hora{width:58px;padding-left:10px;font-size:.88rem}
+  .cuadrante thead th{font-size:0;padding:14px 2px}
+  .cuadrante thead th small{display:block;font-size:15px}
+  .cuadrante th.hora{width:62px;padding-left:12px;font-size:17px}
+  .cuadrante thead th.hora{font-size:0}
   .cuadrante td{padding:5px 3px}
-  .slot{padding:8px 2px;font-size:.8rem}
+  .slot{padding:9px 2px;font-size:13px;border-radius:10px}
   .slot small{display:none}
 }
 
-/* App de reservas: banda oscura con el azul de la app */
-section.reservas{background:var(--ink);color:#fff}
-.reservas .eyebrow{color:#B9B5AC}
-.reservas a:not(.btn){color:#fff}
-.res{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
-.res h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:700;margin:10px 0 12px}
-.res .lead2{color:#D9D6CF;font-size:1.06rem;max-width:46ch}
-.res-list{list-style:none;margin:18px 0 26px;padding:0;display:flex;flex-direction:column;gap:11px}
-.res-list li{display:flex;gap:10px;align-items:flex-start;color:#EDEBE6}
-.res-list svg{width:20px;height:20px;flex:0 0 auto;margin-top:3px;color:#8DB4DC}
-.res-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.res-cta .btn{background:#2F5D8A;border-color:#2F5D8A;color:#fff}
-.res-cta .btn[aria-disabled="true"]{background:transparent;border-color:#55524D;color:#B9B5AC;cursor:default;filter:none}
-.res-cta span{color:#B9B5AC;font-size:.95rem}
-.pronto{display:inline-block;margin-left:8px;background:#2F5D8A;color:#fff;border-radius:99px;padding:2px 9px;font-size:.66rem;letter-spacing:.08em;vertical-align:1px}
-.res-movil{border:1px solid #33322F}
-.res-movil .pant{color:var(--ink)}
-.res-movil .tarj span{color:var(--muted)}
-.res-movil .bar i{background:#2F5D8A}
-.res-movil .bar i svg{height:14px;width:14px}
-.res-movil .tarj .ok{color:#1F7A45;font-weight:700}
-.res-movil .tarj .libres{color:#1F7A45;font-weight:600}
-.res-h3{font-family:var(--f-display);font-size:1.4rem;margin:52px 0 0}
-.pasos{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.pasos li{display:flex;gap:14px;background:#1A1A18;border:1px solid #2A2A28;border-radius:16px;padding:18px}
-.pasos li>b{width:34px;height:34px;border-radius:10px;background:#2F5D8A;display:grid;place-items:center;font-family:var(--f-display);flex:0 0 auto}
-.pasos h4{margin:0 0 4px;font-family:var(--f-display);font-size:1.05rem}
-.pasos p{color:#B9B5AC;font-size:.95rem}
-.instalar{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
-.disp{background:#fff;color:var(--ink);border-radius:16px;padding:18px 20px}
-.disp .t{font-family:var(--f-display);font-size:1.1rem;display:flex;align-items:center;gap:8px}
-.disp ol{margin:10px 0 0;padding-left:20px;color:var(--muted);display:flex;flex-direction:column;gap:6px}
-.res-nota{margin-top:18px;color:#B9B5AC;display:flex;align-items:center;gap:12px}
-.res-nota img{width:44px;height:44px;border-radius:11px;flex:0 0 auto}
-@media (max-width:860px){.res{grid-template-columns:1fr}.res-movil{width:240px}.pasos,.instalar{grid-template-columns:1fr}}
-
 /* Noticias */
-.noticias{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
-.noticia{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.noticia .foto{aspect-ratio:16/9;background:var(--bone-2);overflow:hidden}
-.noticia .foto img{width:100%;height:100%;object-fit:cover}
-.noticia .cuerpo{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.noticia time{font-size:.82rem;font-weight:600;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
-.noticia h3{font-size:1.2rem;font-weight:600;line-height:1.25}
-.noticia p{color:var(--muted);white-space:pre-line}
+.noticias{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.noticia{background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
+.noticia .foto{aspect-ratio:16/10;background:var(--paper-2);overflow:hidden}
+.noticia .foto img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease-out)}
+.noticia:hover .foto img{transform:scale(1.04)}
+.noticia .cuerpo{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.noticia time{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.18em}
+.noticia h3{font:700 22px/1.2 var(--f-body);letter-spacing:-.015em;text-wrap:balance}
+.noticia p{color:var(--muted);white-space:pre-line;font-size:16px}
 .noticia p.corto{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.noticia button.mas{align-self:flex-start;margin-top:auto;background:none;border:0;padding:4px 0;font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.vacio{padding:28px;border-radius:18px;border:1.5px dashed var(--line);color:var(--muted);text-align:center;background:#fff}
-.ver-todas{margin-top:20px;text-align:center}
+.noticia button.mas{align-self:flex-start;margin-top:auto;background:none;border:0;padding:6px 0;font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:4px;color:var(--ink)}
+.vacio{padding:36px;border-radius:28px;border:1.5px dashed var(--line);color:var(--muted);text-align:center;background:transparent}
+.ver-todas{margin-top:26px;text-align:center}
 
-/* Nutrición */
-.nutri{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
-.nutri ul{margin:18px 0 26px;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
-.nutri li{display:flex;gap:10px;align-items:flex-start}
-.nutri li svg{width:20px;height:20px;flex:0 0 auto;margin-top:3px}
-.movil{justify-self:center;width:min(100%,290px);aspect-ratio:9/17;border-radius:36px;background:var(--ink);padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.18)}
-.movil .pant{background:var(--bone);border-radius:26px;height:100%;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:16px 14px}
-.movil .bar{display:flex;align-items:center;gap:8px;font-family:var(--f-display);font-weight:700;font-size:.85rem}
-.movil .bar i{width:22px;height:22px;border-radius:6px;background:var(--ink);display:grid;place-items:center;color:#fff}
-.movil .bar i svg{height:15px;width:auto}
-.movil .tarj{background:#fff;border-radius:14px;padding:11px 12px;display:flex;flex-direction:column;gap:4px;font-size:.78rem}
-.movil .tarj b{font-size:.86rem}
-.movil .tarj .k{font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
-.movil .barra{height:5px;border-radius:3px;background:var(--bone-2);overflow:hidden}
+/* App de menús */
+.app{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(40px,6vw,96px);align-items:center}
+.app ul{margin:28px 0 32px;padding:0;list-style:none;border-top:1px solid var(--fg-12)}
+.app li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--fg-12);color:var(--fg-80)}
+.app li svg{width:20px;height:20px;flex:0 0 auto;margin-top:3px;color:var(--amber)}
+.app .acciones{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:center}
+#pruebaTxt{color:var(--fg-60);font-size:15px}
+#pruebaTxt .oferta{color:var(--fg)}
+.aviso-menus{color:var(--fg-40);font-size:13px;margin-top:18px;max-width:52ch}
+.movil{justify-self:center;width:min(100%,320px);aspect-ratio:9/18.5;border-radius:48px;background:#1D1D1B;padding:12px;box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.08);transform:rotate(-3deg)}
+.movil .pant{background:var(--paper);color:var(--ink);border-radius:37px;height:100%;overflow:hidden;display:flex;flex-direction:column;gap:9px;padding:18px 14px}
+.movil .bar{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin-bottom:4px}
+.movil .bar i{width:24px;height:24px;border-radius:7px;background:var(--ink);display:grid;place-items:center;color:#fff}
+.movil .bar i svg{height:16px;width:auto}
+.movil .bar small{font-weight:600;font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.movil .tarj{background:#fff;border-radius:16px;padding:12px 13px;display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--muted)}
+.movil .tarj b{font-size:14px;color:var(--ink)}
+.movil .tarj .k{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8A867E}
+.movil .tarj .t{align-self:flex-start;background:var(--paper-2);color:var(--ink);border-radius:999px;padding:2px 8px;font-size:10.5px;font-weight:600}
+.movil .barra{height:5px;border-radius:3px;background:var(--paper-2);overflow:hidden;margin-top:2px}
 .movil .barra span{display:block;height:100%;width:92%;background:var(--ink)}
-@media (max-width:860px){.nutri{grid-template-columns:1fr}.movil{width:240px}}
+.movil .nevera{background:var(--amber);color:#121212;border-radius:12px;padding:10px 12px;font-weight:700;font-size:12.5px;text-align:center}
+@media (max-width:900px){.app{grid-template-columns:1fr}.movil{width:260px}}
+
+/* App de reservas */
+#reservas .idx{flex-wrap:wrap;row-gap:10px}
+.pronto{white-space:nowrap;display:inline-block;margin-left:6px;background:var(--amber);color:var(--amber-ink);border-radius:999px;padding:3px 10px;font-size:10.5px;letter-spacing:.14em}
+.app li b{color:var(--fg)}
+.res-txt{color:var(--fg-60);font-size:15px}
+.btn[aria-disabled="true"]{background:transparent;border-color:var(--fg-12);color:var(--fg-60);cursor:default}
+.res-movil{transform:rotate(3deg)}
+.res-movil .bar i svg{height:15px;width:15px}
+.res-movil .tarj .ok{color:#1F7A45;font-weight:700}
+.res-h3{font:400 clamp(30px,3.4vw,44px)/1 var(--f-display);text-transform:uppercase;letter-spacing:.01em;margin:clamp(64px,8vw,104px) 0 0;padding-top:28px;border-top:1px solid var(--fg-12)}
+.pasos{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pasos li{display:flex;gap:16px;background:var(--bg-2);border:1px solid var(--fg-12);border-radius:28px;padding:24px}
+.pasos .n{font:400 22px/1.2 var(--f-display);color:var(--amber);letter-spacing:.04em;flex:0 0 auto}
+.pasos h4{margin:0 0 6px;font:600 19px/1.25 var(--f-body)}
+.pasos p{color:var(--fg-60);font-size:15.5px}
+.pasos p b{color:var(--fg-80)}
+.instalar{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.disp{background:var(--fg);color:var(--ink);border-radius:28px;padding:24px 26px}
+.disp .t{font:400 26px/1 var(--f-display);text-transform:uppercase;letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+.disp ol{margin:14px 0 0;padding-left:20px;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+.disp ol b{color:var(--ink)}
+.res-nota{margin-top:22px;color:var(--fg-60);display:flex;align-items:center;gap:14px}
+.res-nota img{width:44px;height:44px;border-radius:12px;flex:0 0 auto}
+.res-nota b{color:var(--fg)}
+@media (max-width:900px){.pasos,.instalar{grid-template-columns:1fr}.res-movil{transform:rotate(2deg)}}
 
 /* Contacto */
-.contacto{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:stretch}
+.contacto{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:18px;align-items:stretch}
 .datos{display:flex;flex-direction:column;gap:12px}
-.dato{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
-.dato .eyebrow{font-size:.7rem}
-.dato b{font-family:var(--f-display);font-size:1.25rem;font-weight:600;font-variant-numeric:tabular-nums}
-.dato .acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-.dato .acc .btn{padding:10px 14px;font-size:.92rem}
-.mapa{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--bone-2);min-height:340px;position:relative;display:grid;place-items:center;text-align:center}
+.dato{background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px 26px;display:flex;flex-direction:column;gap:6px}
+.dato .k{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.dato b{font:400 30px/1.1 var(--f-display);letter-spacing:.01em;text-transform:uppercase}
+.dato .muted{color:var(--muted)}
+.dato .acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.dato .btn{min-height:44px;padding:10px 20px;font-size:14px}
+.mapa{border-radius:28px;overflow:hidden;border:1px solid var(--line);background:var(--paper-2);min-height:380px;position:relative;display:grid;place-items:center;text-align:center}
 .mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.mapa .ph{display:flex;flex-direction:column;align-items:center;gap:12px;padding:24px;max-width:340px}
-.mapa .ph svg{width:46px;height:46px;color:var(--soft)}
-.mapa .ph p{color:var(--muted);font-size:.9rem}
-@media (max-width:860px){.contacto{grid-template-columns:1fr}.mapa{min-height:300px}}
+.mapa .ph{display:flex;flex-direction:column;align-items:center;gap:12px;padding:28px;max-width:340px}
+.mapa .ph svg{width:46px;height:46px;color:var(--muted)}
+.mapa .ph b{font:400 26px/1 var(--f-display);text-transform:uppercase}
+.mapa .ph p{color:var(--muted);font-size:15px}
+@media (max-width:900px){.contacto{grid-template-columns:1fr}.mapa{min-height:320px}}
+
+/* Cierre */
+.cierre{text-align:center;padding-block:clamp(110px,14vw,190px) clamp(80px,9vw,120px);overflow:hidden;position:relative;isolation:isolate}
+.cierre::before{content:"";position:absolute;inset:auto 0 -30% 0;height:80%;z-index:-1;background:radial-gradient(50% 60% at 50% 100%,rgba(242,170,60,.14),transparent 70%)}
+.cierre .big{font:400 clamp(60px,14.5vw,210px)/.84 var(--f-display);text-transform:uppercase;letter-spacing:-.005em;white-space:nowrap}
+.cierre .big .q{color:var(--amber)}
+.cierre p{color:var(--fg-60);margin:26px auto 30px;max-width:32rem;font-size:18px}
+.cierre .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 
 /* Pie */
-footer{background:var(--ink);color:#B9B5AC;padding-block:44px calc(32px + env(safe-area-inset-bottom,0px))}
-footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start}
-footer .wm{color:#fff}
+footer{background:var(--bg);color:var(--fg-60);border-top:1px solid var(--fg-12);padding-block:44px calc(36px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start}
+footer .wm{color:var(--fg)}
 footer .wm svg{height:46px;width:auto}
-footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
-footer nav a,footer nav button{color:#D9D6CF;text-decoration:none;font:inherit;font-size:.92rem;background:none;border:0;padding:0;cursor:pointer}
-footer nav a:hover,footer nav button:hover{color:#fff;text-decoration:underline}
-footer small{display:block;margin-top:14px;font-size:.82rem}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer nav a,footer nav button{color:var(--fg-80);text-decoration:none;font:inherit;font-size:14px;background:none;border:0;padding:0;cursor:pointer}
+footer nav a:hover,footer nav button:hover{color:var(--fg);text-decoration:underline;text-underline-offset:4px}
+footer small{display:block;margin-top:14px;font-size:13px}
 
 /* Ventana legal */
-.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:50;display:grid;place-items:center;padding:16px}
-.modal{background:#fff;border-radius:18px;max-width:680px;width:100%;max-height:88vh;overflow:auto;padding:26px}
-.modal h2{font-size:1.4rem;margin-bottom:12px}
-.modal h3{font-size:1.02rem;margin:16px 0 4px}
-.modal p{color:var(--muted);font-size:.95rem;margin-bottom:6px}
-.modal .cerrar{float:right;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1.1rem}
-[hidden]{display:none!important}
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:70;display:grid;place-items:center;padding:16px}
+.modal{background:var(--paper);color:var(--ink);border-radius:28px;max-width:680px;width:100%;max-height:88vh;overflow:auto;padding:30px}
+.modal h2{font:400 34px/1 var(--f-display);text-transform:uppercase;margin-bottom:14px}
+.modal h3{font:700 17px/1.3 var(--f-body);margin:18px 0 4px}
+.modal p{color:var(--muted);font-size:15px;margin-bottom:6px}
+.modal .cerrar{float:right;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1.1rem;color:var(--ink)}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .appear,.ml>span.appear{animation:none!important;opacity:1;transform:none}
+  .hero .flame{animation:none}
+  .js [data-reveal]{opacity:1;transform:none;transition:none}
+  .band .track{animation:none}
+  .btn,.slot,.noticia .foto img{transition:none}
+}
 </style>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="Onlysport Center, inicio"><span class="m" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="154.9 9.3 87.6 272.5"><path fill="currentColor" d="M 168.1 92.6 L 158.6 130.4 C 156.9 138.9 157.6 139.5 157.7 143.6 C 157.8 147.8 157.5 150.7 159 155.3 C 160.4 159.9 160.5 163.9 166.3 171.1 C 172.1 178.4 187.4 191.5 193.6 199 C 199.8 206.4 200.7 208.7 203.5 215.9 C 206.3 223 208.9 231.4 210.1 242.1 L 211.2 279.8 L 227.4 252.9 C 231.5 245.1 233.9 239.2 236 233.1 C 238.1 227 239.4 221.8 240 216.4 C 240.5 211 239.8 204.8 239.1 200.6 C 238.3 196.4 237 194.2 235.3 191.1 C 233.6 187.9 234.7 187.9 228.6 181.7 C 222.6 175.6 206.6 161.9 199 154.1 C 191.4 146.2 187.4 141 183.2 134.7 C 179 128.4 176.6 123.2 174 116.2 Z  M 208.7 11.3 L 209.4 34.1 C 209.4 39.1 209.1 38.7 208.3 41.6 C 207.6 44.6 207.7 46.1 204.8 51.7 C 201.8 57.3 193.4 70.3 190.7 75.4 C 188.1 80.5 189.3 79.9 188.9 82.2 C 188.6 84.6 188.4 86.6 188.8 89.6 C 189.2 92.6 189.7 96.1 191.3 100.4 C 192.9 104.6 195.4 109.8 198.5 114.9 C 201.5 120 206 126.3 209.6 130.9 L 219.8 142.6 L 217.7 126.4 C 217.5 120.7 218 113.4 218.8 108.3 C 219.6 103.1 219.9 101.7 222.5 95.7 C 225.1 89.7 232.2 77.3 234.4 72.3 C 236.6 67.4 235.5 68.2 235.6 65.9 C 235.8 63.5 235.8 61 235.3 58.2 C 234.8 55.3 233.7 51.9 232.4 48.6 C 231.1 45.3 229.7 42.4 227.4 38.4 C 225.1 34.4 221.9 29.1 218.8 24.6 Z  M 208.7 11.3"/></svg></span><span><b>Onlysport</b><small>Center</small></span></a>
-    <nav class="nav" id="nav" aria-label="Secciones">
-      <a href="#entrenamiento">Entrenamiento</a><a href="#turnos">Turnos</a><a href="#reservas">App de reservas</a><a href="#noticias">Noticias</a><a href="#nutricion">Menús</a><a href="#contacto">Contacto</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="top" id="top">
+  <div class="bar">
+    <a class="brand appear appear--scale" style="--d:.05s" href="#inicio" aria-label="Onlysport Center, inicio"><span class="m" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="154.9 9.3 87.6 272.5"><path fill="currentColor" d="M 168.1 92.6 L 158.6 130.4 C 156.9 138.9 157.6 139.5 157.7 143.6 C 157.8 147.8 157.5 150.7 159 155.3 C 160.4 159.9 160.5 163.9 166.3 171.1 C 172.1 178.4 187.4 191.5 193.6 199 C 199.8 206.4 200.7 208.7 203.5 215.9 C 206.3 223 208.9 231.4 210.1 242.1 L 211.2 279.8 L 227.4 252.9 C 231.5 245.1 233.9 239.2 236 233.1 C 238.1 227 239.4 221.8 240 216.4 C 240.5 211 239.8 204.8 239.1 200.6 C 238.3 196.4 237 194.2 235.3 191.1 C 233.6 187.9 234.7 187.9 228.6 181.7 C 222.6 175.6 206.6 161.9 199 154.1 C 191.4 146.2 187.4 141 183.2 134.7 C 179 128.4 176.6 123.2 174 116.2 Z  M 208.7 11.3 L 209.4 34.1 C 209.4 39.1 209.1 38.7 208.3 41.6 C 207.6 44.6 207.7 46.1 204.8 51.7 C 201.8 57.3 193.4 70.3 190.7 75.4 C 188.1 80.5 189.3 79.9 188.9 82.2 C 188.6 84.6 188.4 86.6 188.8 89.6 C 189.2 92.6 189.7 96.1 191.3 100.4 C 192.9 104.6 195.4 109.8 198.5 114.9 C 201.5 120 206 126.3 209.6 130.9 L 219.8 142.6 L 217.7 126.4 C 217.5 120.7 218 113.4 218.8 108.3 C 219.6 103.1 219.9 101.7 222.5 95.7 C 225.1 89.7 232.2 77.3 234.4 72.3 C 236.6 67.4 235.5 68.2 235.6 65.9 C 235.8 63.5 235.8 61 235.3 58.2 C 234.8 55.3 233.7 51.9 232.4 48.6 C 231.1 45.3 229.7 42.4 227.4 38.4 C 225.1 34.4 221.9 29.1 218.8 24.6 Z  M 208.7 11.3"/></svg></span><span><b>Onlysport</b><small>Center</small></span></a>
+    <nav class="nav appear appear--fade" style="--d:.15s" id="nav" aria-label="Secciones">
+      <a href="#entrenamiento">Entrenamiento</a><a href="#turnos">Turnos</a><a href="#reservas">Reservas</a><a href="#noticias">Noticias</a><a href="#menus">Menús</a><a href="#contacto">Contacto</a>
     </nav>
-    <a class="btn wa" href="https://wa.me/34604490693?text=Hola%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20Onlysport%20Center" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="txt">WhatsApp</span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="btn btn-amber appear appear--scale" style="--d:.25s" href="https://wa.me/34604490693?text=Hola%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20Onlysport%20Center" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="txt">WhatsApp</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="l1" d="M4 8h16"/><path class="l2" d="M4 16h16"/></svg></button>
   </div>
 </header>
 
 <main id="inicio">
-  <section class="hero">
-    <div class="wrap">
-      <div>
-        <span class="eyebrow">Aguilar de la Frontera · Desde 2014</span>
-        <h1>Entrenamiento funcional <em>en grupos reducidos</em></h1>
-        <p class="lead">Sesiones de una hora guiadas por entrenador, para todos los niveles. Vienes, entrenas de verdad y te vas mejor de lo que llegaste.</p>
-        <div class="cta">
-          <a class="btn wa" href="https://wa.me/34604490693?text=Hola%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20los%20turnos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Pide información</a>
-          <a class="btn line" href="#turnos">Ver turnos</a>
+  <section class="hero dark" aria-labelledby="h1">
+    <div class="light-fx" aria-hidden="true"></div>
+    <div class="flame" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="154.9 9.3 87.6 272.5"><path fill="currentColor" d="M 168.1 92.6 L 158.6 130.4 C 156.9 138.9 157.6 139.5 157.7 143.6 C 157.8 147.8 157.5 150.7 159 155.3 C 160.4 159.9 160.5 163.9 166.3 171.1 C 172.1 178.4 187.4 191.5 193.6 199 C 199.8 206.4 200.7 208.7 203.5 215.9 C 206.3 223 208.9 231.4 210.1 242.1 L 211.2 279.8 L 227.4 252.9 C 231.5 245.1 233.9 239.2 236 233.1 C 238.1 227 239.4 221.8 240 216.4 C 240.5 211 239.8 204.8 239.1 200.6 C 238.3 196.4 237 194.2 235.3 191.1 C 233.6 187.9 234.7 187.9 228.6 181.7 C 222.6 175.6 206.6 161.9 199 154.1 C 191.4 146.2 187.4 141 183.2 134.7 C 179 128.4 176.6 123.2 174 116.2 Z  M 208.7 11.3 L 209.4 34.1 C 209.4 39.1 209.1 38.7 208.3 41.6 C 207.6 44.6 207.7 46.1 204.8 51.7 C 201.8 57.3 193.4 70.3 190.7 75.4 C 188.1 80.5 189.3 79.9 188.9 82.2 C 188.6 84.6 188.4 86.6 188.8 89.6 C 189.2 92.6 189.7 96.1 191.3 100.4 C 192.9 104.6 195.4 109.8 198.5 114.9 C 201.5 120 206 126.3 209.6 130.9 L 219.8 142.6 L 217.7 126.4 C 217.5 120.7 218 113.4 218.8 108.3 C 219.6 103.1 219.9 101.7 222.5 95.7 C 225.1 89.7 232.2 77.3 234.4 72.3 C 236.6 67.4 235.5 68.2 235.6 65.9 C 235.8 63.5 235.8 61 235.3 58.2 C 234.8 55.3 233.7 51.9 232.4 48.6 C 231.1 45.3 229.7 42.4 227.4 38.4 C 225.1 34.4 221.9 29.1 218.8 24.6 Z  M 208.7 11.3"/></svg></div>
+    <div class="wrap inner">
+      <span class="label appear appear--soft" style="--d:.3s">Funcional · Aguilar de la Frontera</span>
+      <h1 id="h1">
+        <span class="ml"><span class="appear" style="--d:.42s">Entrena</span></span>
+        <span class="ml"><span class="appear" style="--d:.56s">de verdad<span class="dot">.</span></span></span>
+      </h1>
+      <div class="bottom">
+        <div>
+          <p class="lede appear appear--soft" style="--d:.8s">Grupos reducidos, una hora con entrenador y ejercicios que te sirven fuera del gimnasio. Para todos los niveles, desde 2014.</p>
+          <div class="cta">
+            <a class="btn btn-amber appear appear--btn" style="--d:.95s" href="https://wa.me/34604490693?text=Hola%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20los%20turnos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Pide información</a>
+            <a class="btn btn-ghost appear appear--btn" style="--d:1.05s" href="#turnos">Ver turnos <span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat appear appear--soft" style="--d:1.1s"><b>60 min</b><span>por sesión, con entrenador</span></div>
+          <div class="stat appear appear--soft" style="--d:1.2s"><b id="factTurnos">9 turnos</b><span id="factDias">de lunes a viernes, mañana y tarde</span></div>
+          <div class="stat appear appear--soft" style="--d:1.3s"><b>2014</b><span>entrenando en Aguilar</span></div>
         </div>
       </div>
-      <div class="flame" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="154.9 9.3 87.6 272.5"><path fill="currentColor" d="M 168.1 92.6 L 158.6 130.4 C 156.9 138.9 157.6 139.5 157.7 143.6 C 157.8 147.8 157.5 150.7 159 155.3 C 160.4 159.9 160.5 163.9 166.3 171.1 C 172.1 178.4 187.4 191.5 193.6 199 C 199.8 206.4 200.7 208.7 203.5 215.9 C 206.3 223 208.9 231.4 210.1 242.1 L 211.2 279.8 L 227.4 252.9 C 231.5 245.1 233.9 239.2 236 233.1 C 238.1 227 239.4 221.8 240 216.4 C 240.5 211 239.8 204.8 239.1 200.6 C 238.3 196.4 237 194.2 235.3 191.1 C 233.6 187.9 234.7 187.9 228.6 181.7 C 222.6 175.6 206.6 161.9 199 154.1 C 191.4 146.2 187.4 141 183.2 134.7 C 179 128.4 176.6 123.2 174 116.2 Z  M 208.7 11.3 L 209.4 34.1 C 209.4 39.1 209.1 38.7 208.3 41.6 C 207.6 44.6 207.7 46.1 204.8 51.7 C 201.8 57.3 193.4 70.3 190.7 75.4 C 188.1 80.5 189.3 79.9 188.9 82.2 C 188.6 84.6 188.4 86.6 188.8 89.6 C 189.2 92.6 189.7 96.1 191.3 100.4 C 192.9 104.6 195.4 109.8 198.5 114.9 C 201.5 120 206 126.3 209.6 130.9 L 219.8 142.6 L 217.7 126.4 C 217.5 120.7 218 113.4 218.8 108.3 C 219.6 103.1 219.9 101.7 222.5 95.7 C 225.1 89.7 232.2 77.3 234.4 72.3 C 236.6 67.4 235.5 68.2 235.6 65.9 C 235.8 63.5 235.8 61 235.3 58.2 C 234.8 55.3 233.7 51.9 232.4 48.6 C 231.1 45.3 229.7 42.4 227.4 38.4 C 225.1 34.4 221.9 29.1 218.8 24.6 Z  M 208.7 11.3"/></svg></div>
     </div>
-    <div class="facts"><div class="wrap">
-      <div class="fact"><b>60 min</b><span>por sesión, con entrenador</span></div>
-      <div class="fact"><b id="factTurnos">9 turnos</b><span id="factDias">de lunes a viernes, mañana y tarde</span></div>
-      <div class="fact"><b>Desde 2014</b><span>entrenando en Aguilar</span></div>
-    </div></div>
   </section>
 
-  <section class="s" id="entrenamiento">
+  <div class="band" aria-label="Material del centro: SkiErg, trineo, air bike, remo de agua, cinta sin motor, sacos de arena y mancuernas">
+    <div class="track" aria-hidden="true">
+      <div class="group"><span>SkiErg</span><i></i><span>Trineo</span><i></i><span>Air bike</span><i></i><span>Remo de agua</span><i></i><span>Cinta sin motor</span><i></i><span>Sacos de arena</span><i></i><span>Mancuernas</span><i></i></div>
+      <div class="group"><span>SkiErg</span><i></i><span>Trineo</span><i></i><span>Air bike</span><i></i><span>Remo de agua</span><i></i><span>Cinta sin motor</span><i></i><span>Sacos de arena</span><i></i><span>Mancuernas</span><i></i></div>
+    </div>
+  </div>
+
+  <section class="s dark" id="entrenamiento">
     <div class="wrap">
-      <div class="s-head"><span class="eyebrow">Entrenamiento</span><h2>Así entrenamos</h2><p>Trabajo de fuerza, resistencia y movilidad con ejercicios que usas en tu día a día. Cada sesión es distinta y se adapta a tu nivel.</p></div>
-      <div class="ent">
-        <div class="puntos">
-          <div class="punto"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c2.6.1 4.4 1.7 5 4.5"/></svg></span><div><h3>Grupos reducidos</h3><p>Plazas limitadas en cada turno para que el entrenador te corrija y te siga de cerca.</p></div></div>
-          <div class="punto"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><div><h3>Una hora, bien aprovechada</h3><p>Calentamiento, bloque principal y vuelta a la calma. Sin esperas ni máquinas ocupadas.</p></div></div>
-          <div class="punto"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19V14M10 19V10M15 19V7M20 19V4"/></svg></span><div><h3>Para todos los niveles</h3><p>Da igual si empiezas desde cero o si preparas una competición: ajustamos cargas y ejercicios a ti.</p></div></div>
-          <div class="punto"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h3"/></svg></span><div><h3>Turnos fijos de 2 o 3 días</h3><p>Eliges tu turno y tienes tu hueco reservado toda la temporada. Si un día no puedes, te cambias de turno desde nuestra <a href="#reservas">app de reservas</a>.</p></div></div>
-        </div>
-        <div>
-          <div class="material">
+      <div class="s-head">
+        <span class="idx" data-reveal>01 · Entrenamiento</span>
+        <h2 data-reveal style="--y:40px">Una hora<br><span class="soft">que cunde</span></h2>
+        <p data-reveal style="--d:.1s">Fuerza, resistencia y movilidad con ejercicios que usas en tu día a día. Cada sesión es distinta y se adapta a tu nivel.</p>
+      </div>
+      <div class="metodo">
+        <ol class="lista">
+          <li data-reveal><span class="n">01</span><div><h3>Grupos reducidos</h3><p>Plazas limitadas en cada turno para que el entrenador te corrija y te siga de cerca.</p></div></li>
+          <li data-reveal style="--d:.08s"><span class="n">02</span><div><h3>Una hora, bien aprovechada</h3><p>Calentamiento, bloque principal y vuelta a la calma. Sin esperas ni máquinas ocupadas.</p></div></li>
+          <li data-reveal style="--d:.16s"><span class="n">03</span><div><h3>Para todos los niveles</h3><p>Da igual si empiezas desde cero o si preparas una competición: ajustamos cargas y ejercicios a ti.</p></div></li>
+          <li data-reveal style="--d:.24s"><span class="n">04</span><div><h3>Tu turno fijo, 2 o 3 días</h3><p>Tienes tu hueco reservado toda la temporada. Si un día no puedes, te cambias de turno desde la app de reservas.</p></div></li>
+        </ol>
+        <div class="lado">
+          <div class="card" data-reveal>
             <h3>Material del centro</h3>
             <p>Lo que vas a usar en tus entrenamientos.</p>
-            <ul>
-              <li><b>SkiErg</b><small>remada vertical</small></li>
-              <li><b>Trineo</b><small>sobre 8 m de césped</small></li>
-              <li><b>Air bike</b><small>bici de aire</small></li>
-              <li><b>Remo de agua</b><small>cardio de cuerpo entero</small></li>
-              <li><b>Cinta autopropulsada</b><small>sin motor</small></li>
-              <li><b>Sacos de arena</b><small>hasta 30 kg</small></li>
-              <li><b>Mancuernas</b><small>de todos los pesos</small></li>
-              <li><b>Y mucho más</b><small>pásate a verlo</small></li>
-            </ul>
+            <dl class="equipo">
+              <div><dt>SkiErg</dt><dd>remada vertical</dd></div>
+              <div><dt>Trineo</dt><dd>sobre 8 m de césped</dd></div>
+              <div><dt>Air bike</dt><dd>bici de aire</dd></div>
+              <div><dt>Remo de agua</dt><dd>cardio de cuerpo entero</dd></div>
+              <div><dt>Cinta autopropulsada</dt><dd>sin motor</dd></div>
+              <div><dt>Sacos de arena</dt><dd>hasta 30 kg</dd></div>
+              <div><dt>Mancuernas</dt><dd>de todos los pesos</dd></div>
+              <div><dt>Y mucho más</dt><dd>pásate a verlo</dd></div>
+            </dl>
           </div>
-          <div class="personal">
-            <div><b>Entrenamiento personal</b><p>Sesiones individuales con un plan solo para ti. Pregúntanos.</p></div>
-            <a class="btn" href="https://wa.me/34604490693?text=Hola%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20el%20entrenamiento%20personal" target="_blank" rel="noopener">Preguntar</a>
+          <div class="card personal" data-reveal style="--d:.1s">
+            <div><h3>Entrenamiento personal</h3><p>Sesiones individuales con un plan solo para ti.</p></div>
+            <a class="btn btn-ink" href="https://wa.me/34604490693?text=Hola%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20el%20entrenamiento%20personal" target="_blank" rel="noopener">Preguntar</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="s alt" id="turnos">
+  <section class="s light sheet" id="turnos">
     <div class="wrap">
-      <div class="s-head"><span class="eyebrow">Turnos</span><h2>Horario de entrenamientos</h2><p>Todas las sesiones duran una hora. Cada turno tiene sus días fijos a la semana, y si un día no puedes venir, te cambias a otro turno con hueco desde la <a href="#reservas"><b>app de reservas de Onlysport</b></a>.</p></div>
-      <div class="leyenda" id="leyenda"></div>
-      <div class="grid-wrap"><table class="cuadrante" id="cuadrante" aria-label="Cuadrante semanal de turnos"></table></div>
+      <div class="s-head">
+        <span class="idx" data-reveal>02 · Turnos</span>
+        <h2 data-reveal style="--y:40px">Elige<br><span class="soft">tu hora</span></h2>
+        <p data-reveal style="--d:.1s">Todas las sesiones duran una hora. Cada turno tiene sus días fijos y, si un día no puedes venir, te cambias a otro turno con hueco desde la <a href="#reservas"><b>app de reservas de Onlysport</b></a>.</p>
+      </div>
+      <div class="leyenda" id="leyenda" data-reveal></div>
+      <div class="grid-wrap" data-reveal style="--d:.08s"><table class="cuadrante" id="cuadrante" aria-label="Cuadrante semanal de turnos"></table></div>
       <div class="turnos-lista" id="turnosLista"></div>
-      <p class="nota">Las plazas de cada turno son limitadas. Escríbenos para saber qué turnos tienen hueco.</p>
+      <p class="nota">Las plazas de cada turno son limitadas. <b>Escríbenos para saber qué turnos tienen hueco.</b></p>
     </div>
   </section>
 
-  <section class="s reservas" id="reservas">
-    <div class="wrap res">
+  <section class="s dark sheet" id="reservas">
+    <div class="wrap app res">
       <div>
-        <span class="eyebrow">App de reservas Onlysport <span class="pronto" data-res-pronto>Muy pronto</span></span>
-        <h2>Tus clases, desde el móvil</h2>
-        <p class="lead2">Tu turno sigue reservado cada semana. Con la app gestionas tus clases en segundos, sin llamar ni escribir.</p>
-        <ul class="res-list">
+        <div class="s-head" style="grid-template-columns:1fr;margin-bottom:0">
+          <span class="idx" data-reveal>03 · App de reservas <span class="pronto" data-res-pronto>Muy pronto</span></span>
+          <h2 data-reveal style="--y:40px">Tus clases<br><span class="soft">en el móvil</span></h2>
+        </div>
+        <p data-reveal style="color:var(--fg-60);font-size:17px;margin-top:22px;max-width:34rem">Tu turno sigue reservado cada semana. Con la app gestionas tus clases en segundos, sin llamar ni escribir.</p>
+        <ul class="checks" data-reveal style="--d:.08s">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke-width="1.6"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span><b>¿No puedes venir?</b> Quítate de la clase y deja el hueco libre para otro.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke-width="1.6"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span><b>Cámbiate de turno</b> a cualquier clase con plazas libres esa semana.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke-width="1.6"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span><b>Lista de espera:</b> si está completa, apúntate. Si se libera una plaza, entras solo y te avisamos.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke-width="1.6"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>Tus clases de la semana y los <b>avisos del centro</b>, siempre a mano.</span></li>
         </ul>
-        <div class="res-cta">
-          <a class="btn" href="https://reservas.onlysportcenter.es" data-res-btn>Abrir la app de reservas</a>
-          <span data-res-txt>reservas.onlysportcenter.es</span>
+        <div class="acciones" data-reveal style="--d:.12s">
+          <a class="btn btn-amber" href="https://reservas.onlysportcenter.es" data-res-btn>Abrir la app de reservas <span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <span class="res-txt" data-res-txt>reservas.onlysportcenter.es</span>
         </div>
       </div>
-      <div class="movil res-movil" aria-hidden="true"><div class="pant">
-        <div class="bar"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14" rx="2.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M9 14.5l2 2 4-4"/></svg></i>Onlysport · Reservas</div>
+      <div class="movil res-movil" aria-hidden="true" data-reveal style="--y:60px;--dur:1s"><div class="pant">
+        <div class="bar"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14" rx="2.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M9 14.5l2 2 4-4"/></svg></i><span>Onlysport<br><small>Reservas</small></span></div>
         <div class="tarj"><span class="k">Lunes · 19:30</span><b>Entrenamiento funcional</b><span class="ok">✓ Reservada · tu grupo</span></div>
-        <div class="tarj"><span class="k">Martes · 18:30</span><b>Entrenamiento funcional</b><span class="libres">3 plazas libres</span></div>
+        <div class="tarj"><span class="k">Martes · 18:30</span><b>Entrenamiento funcional</b><span class="ok">3 plazas libres</span></div>
         <div class="tarj"><span class="k">Jueves · 20:30</span><b>Completa</b><span>En lista de espera · vas el nº 1</span></div>
-        <div class="tarj"><span class="k">Aviso</span><b>¡Se ha liberado una plaza!</b><span>Ya tienes reserva el jueves</span></div>
+        <div class="nevera">¡Se ha liberado una plaza! Ya tienes reserva el jueves</div>
       </div></div>
     </div>
     <div class="wrap">
-      <h3 class="res-h3">Cómo empezar</h3>
+      <h3 class="res-h3" data-reveal>Cómo empezar</h3>
       <ol class="pasos">
-        <li><b>1</b><div><h4>Entra con tu email</h4><p>Abre <b>reservas.onlysportcenter.es</b> y escribe el email que nos diste en el centro.</p></div></li>
-        <li><b>2</b><div><h4>Escribe el código</h4><p>Te llega un código al correo (si no lo ves, mira en Spam). Sin contraseñas, y solo la primera vez en cada móvil.</p></div></li>
-        <li><b>3</b><div><h4>Instálala en tu móvil</h4><p>Así la tienes con su icono, como una app más. Te lo explicamos aquí abajo.</p></div></li>
+        <li data-reveal><span class="n">01</span><div><h4>Entra con tu email</h4><p>Abre <b>reservas.onlysportcenter.es</b> y escribe el email que nos diste en el centro.</p></div></li>
+        <li data-reveal style="--d:.08s"><span class="n">02</span><div><h4>Escribe el código</h4><p>Te llega un código al correo (si no lo ves, mira en Spam). Sin contraseñas, y solo la primera vez en cada móvil.</p></div></li>
+        <li data-reveal style="--d:.16s"><span class="n">03</span><div><h4>Instálala en tu móvil</h4><p>Así la tienes con su icono, como una app más. Te lo explicamos aquí abajo.</p></div></li>
       </ol>
       <div class="instalar">
-        <div class="disp"><b class="t"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1-2.8-4.3zM13.9 5.3c.7-.8 1.2-2 1-3.2-1 .1-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3.1 1.1 0 2.2-.6 2.9-1.4z"/></svg>iPhone</b>
+        <div class="disp" data-reveal><b class="t"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1-2.8-4.3zM13.9 5.3c.7-.8 1.2-2 1-3.2-1 .1-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3.1 1.1 0 2.2-.6 2.9-1.4z"/></svg>iPhone</b>
           <ol><li>Abre la app en <b>Safari</b>.</li><li>Pulsa el botón <b>Compartir</b> (el cuadrado con una flecha hacia arriba).</li><li>Elige <b>Añadir a pantalla de inicio</b> y pulsa <b>Añadir</b>.</li></ol></div>
-        <div class="disp"><b class="t"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .6.4 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.6 0 1-.4 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zM15.5 2.2l1.3-1.3a.3.3 0 0 0-.4-.4L15 1.9A6 6 0 0 0 12 1a6 6 0 0 0-3 .9L7.6.5a.3.3 0 0 0-.4.4l1.3 1.3A6 6 0 0 0 6 7h12a6 6 0 0 0-2.5-4.8zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg>Android</b>
+        <div class="disp" data-reveal style="--d:.08s"><b class="t"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .6.4 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.6 0 1-.4 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zM15.5 2.2l1.3-1.3a.3.3 0 0 0-.4-.4L15 1.9A6 6 0 0 0 12 1a6 6 0 0 0-3 .9L7.6.5a.3.3 0 0 0-.4.4l1.3 1.3A6 6 0 0 0 6 7h12a6 6 0 0 0-2.5-4.8zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg>Android</b>
           <ol><li>Abre la app en <b>Chrome</b>.</li><li>Pulsa el menú <b>⋮</b> (arriba a la derecha).</li><li>Elige <b>Instalar aplicación</b> o <b>Añadir a pantalla de inicio</b>.</li></ol></div>
       </div>
-      <p class="res-nota"><img src="https://reservas.onlysportcenter.es/icons/icon-192.png" alt="" onerror="this.remove()"><span>Te aparecerá el icono azul de <b>Reservas</b>, junto al de la app de menús. ¿Alguna duda? Pregúntanos en el centro o por WhatsApp.</span></p>
+      <p class="res-nota"><img src="https://reservas.onlysportcenter.es/icons/icon-192.png" alt="" onerror="this.remove()"><span>Te aparecerá el icono de <b>Reservas</b>, junto al de la app de menús. ¿Alguna duda? Pregúntanos en el centro o por WhatsApp.</span></p>
     </div>
   </section>
   <script>
@@ -396,56 +508,77 @@ footer small{display:block;margin-top:14px;font-size:.82rem}
   })();
   </script>
 
-  <section class="s" id="noticias">
+  <section class="s light sheet" id="noticias">
     <div class="wrap">
-      <div class="s-head"><span class="eyebrow">Noticias</span><h2>Novedades del centro</h2></div>
+      <div class="s-head">
+        <span class="idx" data-reveal>04 · Noticias</span>
+        <h2 data-reveal style="--y:40px">Lo último<br><span class="soft">del centro</span></h2>
+      </div>
       <div class="noticias" id="listaNoticias"><div class="vacio">Muy pronto publicaremos aquí las novedades del centro.</div></div>
-      <div class="ver-todas" id="verTodas" hidden><button class="btn line" id="btnTodas">Ver todas las noticias</button></div>
+      <div class="ver-todas" id="verTodas" hidden><button class="btn btn-line" id="btnTodas">Ver todas las noticias</button></div>
     </div>
   </section>
 
-  <section class="s alt" id="nutricion">
-    <div class="wrap nutri">
+  <section class="s dark sheet" id="menus">
+    <div class="wrap app">
       <div>
-        <span class="eyebrow">App de menús para socios</span>
-        <h2 style="font-size:clamp(1.8rem,3.6vw,2.6rem);margin:10px 0 12px">Tus menús de la semana, en el móvil</h2>
-        <p style="color:var(--muted);font-size:1.06rem">Para socios del centro. Propuestas de menú saludable según tu objetivo y tus gustos, que se recalculan según tu evolución.</p>
-        <ul>
+        <div class="s-head" style="grid-template-columns:1fr;margin-bottom:0">
+          <span class="idx" data-reveal>05 · App de menús para socios</span>
+          <h2 data-reveal style="--y:40px">Tu menú<br><span class="soft">en el móvil</span></h2>
+        </div>
+        <p data-reveal style="color:var(--fg-60);font-size:17px;margin-top:22px;max-width:34rem">Menús saludables según tu objetivo y tus gustos, que se recalculan según tu evolución. Comida de aquí y fácil de hacer.</p>
+        <ul data-reveal style="--d:.08s">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke-width="1.6"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>Menús según tu objetivo, tus gustos y tus intolerancias.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke-width="1.6"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>Lista de la compra hecha, semana a semana.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke-width="1.6"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>Seguimiento de tu peso y tus medidas con gráficas.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke-width="1.6"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>Recetas de dulces saludables y una comida libre a la semana.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke-width="1.6"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>«¿Qué hago con lo que tengo?»: platos con lo que hay en tu nevera.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke-width="1.6"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>Tu peso y tus medidas, con gráficas.</span></li>
         </ul>
-        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-          <a class="btn" href="https://nutricion.onlysportcenter.es">Entrar en la app</a>
-          <span style="color:var(--muted);font-size:.95rem" id="pruebaTxt">Para socios del centro: pregúntanos en el centro cómo darte de alta.</span>
+        <div class="acciones" data-reveal style="--d:.12s">
+          <a class="btn btn-amber" href="https://nutricion.onlysportcenter.es">Entrar en la app <span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <span id="pruebaTxt">Para socios del centro: pregúntanos cómo darte de alta.</span>
         </div>
-        <p style="color:var(--muted);font-size:.85rem;margin-top:14px" class="aviso-menus">Menús orientativos de alimentación saludable para personas sanas, generados automáticamente. No son una dieta ni sustituyen a un dietista-nutricionista.</p>
+        <p class="aviso-menus">Menús orientativos de alimentación saludable para personas sanas, generados automáticamente. No son una dieta ni sustituyen a un dietista-nutricionista.</p>
       </div>
-      <div class="movil" aria-hidden="true"><div class="pant">
-        <div class="bar"><i><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="154.9 9.3 87.6 272.5"><path fill="currentColor" d="M 168.1 92.6 L 158.6 130.4 C 156.9 138.9 157.6 139.5 157.7 143.6 C 157.8 147.8 157.5 150.7 159 155.3 C 160.4 159.9 160.5 163.9 166.3 171.1 C 172.1 178.4 187.4 191.5 193.6 199 C 199.8 206.4 200.7 208.7 203.5 215.9 C 206.3 223 208.9 231.4 210.1 242.1 L 211.2 279.8 L 227.4 252.9 C 231.5 245.1 233.9 239.2 236 233.1 C 238.1 227 239.4 221.8 240 216.4 C 240.5 211 239.8 204.8 239.1 200.6 C 238.3 196.4 237 194.2 235.3 191.1 C 233.6 187.9 234.7 187.9 228.6 181.7 C 222.6 175.6 206.6 161.9 199 154.1 C 191.4 146.2 187.4 141 183.2 134.7 C 179 128.4 176.6 123.2 174 116.2 Z  M 208.7 11.3 L 209.4 34.1 C 209.4 39.1 209.1 38.7 208.3 41.6 C 207.6 44.6 207.7 46.1 204.8 51.7 C 201.8 57.3 193.4 70.3 190.7 75.4 C 188.1 80.5 189.3 79.9 188.9 82.2 C 188.6 84.6 188.4 86.6 188.8 89.6 C 189.2 92.6 189.7 96.1 191.3 100.4 C 192.9 104.6 195.4 109.8 198.5 114.9 C 201.5 120 206 126.3 209.6 130.9 L 219.8 142.6 L 217.7 126.4 C 217.5 120.7 218 113.4 218.8 108.3 C 219.6 103.1 219.9 101.7 222.5 95.7 C 225.1 89.7 232.2 77.3 234.4 72.3 C 236.6 67.4 235.5 68.2 235.6 65.9 C 235.8 63.5 235.8 61 235.3 58.2 C 234.8 55.3 233.7 51.9 232.4 48.6 C 231.1 45.3 229.7 42.4 227.4 38.4 C 225.1 34.4 221.9 29.1 218.8 24.6 Z  M 208.7 11.3"/></svg></i>Onlysport · Menús</div>
-        <div class="tarj"><span class="k">Desayuno</span><b>Tostadas con tomate y jamón</b><span>Pan integral 80 g · Tomate 80 g · Jamón 30 g</span></div>
-        <div class="tarj"><span class="k">Comida</span><b>Pollo asado con patatas</b><span>Pechuga 150 g · Patatas 250 g · Ensalada</span></div>
+      <div class="movil" aria-hidden="true" data-reveal style="--y:60px;--dur:1s"><div class="pant">
+        <div class="bar"><i><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="154.9 9.3 87.6 272.5"><path fill="currentColor" d="M 168.1 92.6 L 158.6 130.4 C 156.9 138.9 157.6 139.5 157.7 143.6 C 157.8 147.8 157.5 150.7 159 155.3 C 160.4 159.9 160.5 163.9 166.3 171.1 C 172.1 178.4 187.4 191.5 193.6 199 C 199.8 206.4 200.7 208.7 203.5 215.9 C 206.3 223 208.9 231.4 210.1 242.1 L 211.2 279.8 L 227.4 252.9 C 231.5 245.1 233.9 239.2 236 233.1 C 238.1 227 239.4 221.8 240 216.4 C 240.5 211 239.8 204.8 239.1 200.6 C 238.3 196.4 237 194.2 235.3 191.1 C 233.6 187.9 234.7 187.9 228.6 181.7 C 222.6 175.6 206.6 161.9 199 154.1 C 191.4 146.2 187.4 141 183.2 134.7 C 179 128.4 176.6 123.2 174 116.2 Z  M 208.7 11.3 L 209.4 34.1 C 209.4 39.1 209.1 38.7 208.3 41.6 C 207.6 44.6 207.7 46.1 204.8 51.7 C 201.8 57.3 193.4 70.3 190.7 75.4 C 188.1 80.5 189.3 79.9 188.9 82.2 C 188.6 84.6 188.4 86.6 188.8 89.6 C 189.2 92.6 189.7 96.1 191.3 100.4 C 192.9 104.6 195.4 109.8 198.5 114.9 C 201.5 120 206 126.3 209.6 130.9 L 219.8 142.6 L 217.7 126.4 C 217.5 120.7 218 113.4 218.8 108.3 C 219.6 103.1 219.9 101.7 222.5 95.7 C 225.1 89.7 232.2 77.3 234.4 72.3 C 236.6 67.4 235.5 68.2 235.6 65.9 C 235.8 63.5 235.8 61 235.3 58.2 C 234.8 55.3 233.7 51.9 232.4 48.6 C 231.1 45.3 229.7 42.4 227.4 38.4 C 225.1 34.4 221.9 29.1 218.8 24.6 Z  M 208.7 11.3"/></svg></i><span>Onlysport<br><small>Menús</small></span></div>
+        <div class="nevera">¿Qué hago con lo que tengo?</div>
+        <div class="tarj"><span class="k">Comida</span><b>Papas con choco</b><span class="t">45 min · media</span><span>Sepia 170 g · Patatas 220 g · Guisantes</span></div>
+        <div class="tarj"><span class="k">Cena</span><b>Tomate picado con atún</b><span class="t">10 min · fácil</span></div>
         <div class="tarj"><span class="k">Hoy</span><b>1.810 kcal de 1.820</b><div class="barra"><span></span></div></div>
         <div class="tarj"><span class="k">Progreso</span><b>−2,7 kg y −3 cm de cintura</b><span>Vas por buen camino</span></div>
       </div></div>
     </div>
   </section>
 
-  <section class="s" id="contacto">
+  <section class="s light sheet" id="contacto">
     <div class="wrap">
-      <div class="s-head"><span class="eyebrow">Contacto</span><h2>Ven a conocernos</h2><p>Escríbenos o llámanos y te contamos qué turno te encaja mejor.</p></div>
+      <div class="s-head">
+        <span class="idx" data-reveal>06 · Contacto</span>
+        <h2 data-reveal style="--y:40px">Ven a<br><span class="soft">conocernos</span></h2>
+        <p data-reveal style="--d:.1s">Escríbenos o llámanos y te contamos qué turno te encaja mejor.</p>
+      </div>
       <div class="contacto">
         <div class="datos">
-          <div class="dato"><span class="eyebrow">Teléfono y WhatsApp</span><b>604 490 693</b>
-            <div class="acc"><a class="btn wa" href="https://wa.me/34604490693" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a><a class="btn line" href="tel:+34604490693">Llamar</a></div></div>
-          <div class="dato"><span class="eyebrow">Dirección</span><b>Calle Alonso de Aguilar, 16</b><span style="color:var(--muted)">14920 Aguilar de la Frontera (Córdoba)</span>
-            <div class="acc"><a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Calle%20Alonso%20de%20Aguilar%2016%2C%2014920%20Aguilar%20de%20la%20Frontera%2C%20C%C3%B3rdoba" target="_blank" rel="noopener">Cómo llegar</a></div></div>
-          <div class="dato"><span class="eyebrow">Horario</span><span style="color:var(--muted)">De lunes a viernes, en los turnos de mañana (desde las 9:15) y de tarde (hasta las 22:30).</span></div>
+          <div class="dato" data-reveal><span class="k">Teléfono y WhatsApp</span><b>604 490 693</b>
+            <div class="acc"><a class="btn btn-ink" href="https://wa.me/34604490693" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a><a class="btn btn-line" href="tel:+34604490693">Llamar</a></div></div>
+          <div class="dato" data-reveal style="--d:.08s"><span class="k">Dirección</span><b>Calle Alonso de Aguilar, 16</b><span class="muted">14920 Aguilar de la Frontera (Córdoba)</span>
+            <div class="acc"><a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Calle%20Alonso%20de%20Aguilar%2016%2C%2014920%20Aguilar%20de%20la%20Frontera%2C%20C%C3%B3rdoba" target="_blank" rel="noopener">Cómo llegar</a></div></div>
+          <div class="dato" data-reveal style="--d:.16s"><span class="k">Horario</span><span class="muted">De lunes a viernes, en los turnos de mañana (desde las 9:15) y de tarde (hasta las 22:30).</span></div>
         </div>
-        <div class="mapa" id="mapa">
-          <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>Mapa de Google</b><p>Para no instalar cookies de Google sin tu permiso, el mapa solo se carga si lo pides.</p><button class="btn" id="cargarMapa">Ver el mapa</button></div>
+        <div class="mapa" id="mapa" data-reveal style="--d:.1s">
+          <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>Mapa de Google</b><p>Para no instalar cookies de Google sin tu permiso, el mapa solo se carga si lo pides.</p><button class="btn btn-ink" id="cargarMapa">Ver el mapa</button></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark sheet cierre" aria-labelledby="cierreT">
+    <div class="wrap">
+      <h2 class="big" id="cierreT" data-reveal style="--y:50px">¿Empezamos<span class="q">?</span></h2>
+      <p data-reveal style="--d:.1s">Pásate un día, prueba una clase y decide. Te contamos qué turno tiene hueco.</p>
+      <div class="cta" data-reveal style="--d:.18s">
+        <a class="btn btn-amber" href="https://wa.me/34604490693?text=Hola%2C%20me%20gustar%C3%ADa%20empezar%20en%20Onlysport" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Escríbenos por WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+34604490693">Llamar al 604 490 693</a>
       </div>
     </div>
   </section>
@@ -484,7 +617,7 @@ function pintarTurnos(){
   const dias=DIAS.filter(([k])=>k!=='S'||T.some(t=>t.d.includes('S')));
   const horas=[...new Set(T.map(t=>t.h))].sort();
   $('#leyenda').innerHTML=[...G.entries()].map(([k,g])=>`<span><i class="${g}"></i>${esc(listaDias(k.split('')).replace(/^./,c=>c.toUpperCase()))} (${k.length} ${k.length===1?'día':'días'})</span>`).join('');
-  $('#cuadrante').innerHTML=`<thead><tr><th class="hora" scope="col"><span style="font-size:.8rem;color:var(--soft)">Hora</span></th>${dias.map(([k,n])=>`<th scope="col">${n}<small>${n.slice(0,3)}</small></th>`).join('')}</tr></thead>
+  $('#cuadrante').innerHTML=`<thead><tr><th class="hora" scope="col">Hora</th>${dias.map(([k,n])=>`<th scope="col">${n}<small>${n.slice(0,3)}</small></th>`).join('')}</tr></thead>
     <tbody>${horas.map(h=>`<tr><th class="hora" scope="row">${hora(h)}</th>${dias.map(([k])=>{ const ts=T.filter(t=>t.h===h&&t.d.includes(k)); return `<td>${ts.map(t=>`<span class="slot ${G.get(ordenD(t.d).join(''))}">T${t.n}<small>Turno ${t.n}</small></span>`).join('')}</td>`; }).join('')}</tr>`).join('')}</tbody>`;
   $('#turnosLista').innerHTML=T.map(t=>`<div class="tl"><span class="n ${G.get(ordenD(t.d).join(''))}">${t.n}</span><div><b>Turno ${t.n} · ${hora(t.h)}</b><span>${esc(listaDias(t.d).replace(/^./,c=>c.toUpperCase()))}</span></div></div>`).join('');
   $('#factTurnos').textContent=T.length+' turnos'; $('#factDias').textContent=(T.some(t=>t.d.includes('S'))?'de lunes a sábado':'de lunes a viernes')+', mañana y tarde';
@@ -512,7 +645,7 @@ function pintarNoticias(){
 function pintarCentro(){
   if(CENTRO.pruebaActiva===true) $('#pruebaTxt').textContent=`Prueba gratis ${CENTRO.diasPrueba||14} días: pídela en el centro.`;
   const of=CENTRO.oferta; const quedan=of&&of.activa===true ? Math.max(0,(+of.plazas||0)-(+of.usadas||0)) : 0;
-  if(quedan>0){ const m=Math.max(1,+of.meses||1); const e=$('#pruebaTxt'); e.innerHTML=`<b style="color:var(--ink)">${esc(of.nombre||'Oferta de lanzamiento')}: ${esc(String(of.precio).replace('.',','))} € ${m===1?'el primer mes':`los primeros ${m} meses`}</b> · ${quedan===1?'queda 1 plaza':`quedan ${quedan} plazas`}. Pídela en el centro.`; }
+  if(quedan>0){ const m=Math.max(1,+of.meses||1); const e=$('#pruebaTxt'); e.innerHTML=`<b class="oferta">${esc(of.nombre||'Oferta de lanzamiento')}: ${esc(String(of.precio).replace('.',','))} € ${m===1?'el primer mes':`los primeros ${m} meses`}</b> · ${quedan===1?'queda 1 plaza':`quedan ${quedan} plazas`}. Pídela en el centro.`; }
 }
 
 const LEGAL={
@@ -532,18 +665,33 @@ const LEGAL={
 };
 function abrirLegal(k){ $('#legal').innerHTML=`<div class="modal-bg" data-cerrar="1"><div class="modal" role="dialog" aria-modal="true"><button class="cerrar" data-cerrar="1" aria-label="Cerrar">✕</button>${LEGAL[k]()}</div></div>`; $('#legal .cerrar').focus(); }
 
+function menu(ab){ const n=$('#nav'); n.classList.toggle('abierto',ab); $('#menuBtn').setAttribute('aria-expanded',ab); $('#menuBtn').setAttribute('aria-label',ab?'Cerrar menú':'Abrir menú'); }
 document.addEventListener('click',e=>{
   const t=e.target;
-  if(t.closest('#menuBtn')){ const n=$('#nav'), ab=!n.classList.contains('abierto'); n.classList.toggle('abierto',ab); $('#menuBtn').setAttribute('aria-expanded',ab); return; }
-  if(t.closest('#nav a')){ $('#nav').classList.remove('abierto'); $('#menuBtn').setAttribute('aria-expanded','false'); }
+  if(t.closest('#menuBtn')){ menu(!$('#nav').classList.contains('abierto')); return; }
+  if(t.closest('#nav a')){ menu(false); }
+  else if($('#nav').classList.contains('abierto') && !t.closest('#nav')) menu(false);
   if(t.closest('.mas')){ const p=t.closest('.noticia').querySelector('p.corto'); p.classList.remove('corto'); t.closest('.mas').remove(); return; }
   if(t.closest('#btnTodas')){ todas=true; pintarNoticias(); return; }
   if(t.closest('#cargarMapa')){ $('#mapa').innerHTML='<iframe title="Mapa: Calle Alonso de Aguilar 16, Aguilar de la Frontera" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Calle%20Alonso%20de%20Aguilar%2016%2C%2014920%20Aguilar%20de%20la%20Frontera%2C%20C%C3%B3rdoba&z=16&output=embed"></iframe>'; return; }
   const lg=t.closest('[data-legal]'); if(lg){ abrirLegal(lg.dataset.legal); return; }
   if(t.dataset && t.dataset.cerrar){ $('#legal').innerHTML=''; }
 });
-document.addEventListener('keydown',e=>{ if(e.key==='Escape') $('#legal').innerHTML=''; });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ $('#legal').innerHTML=''; menu(false); } });
+addEventListener('resize',()=>{ if(innerWidth>900) menu(false); });
+addEventListener('scroll',()=>{ $('#top').classList.toggle('scrolled', scrollY>80); },{passive:true});
 $('#anio').textContent=new Date().getFullYear();
+
+// Entrada de la portada: si las animaciones no arrancan, todo queda visible
+const appearEls=document.querySelectorAll('.appear');
+appearEls.forEach(el=>el.addEventListener('animationend',e=>{ if(e.target===el) el.classList.add('is-in'); }));
+requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  const ok=[...appearEls].some(el=>(el.getAnimations?el.getAnimations():[]).some(a=>a.playState==='running'||a.playState==='finished'));
+  if(!ok) appearEls.forEach(el=>el.classList.add('is-in'));
+}));
+// Bloques que aparecen al llegar a ellos
+const io='IntersectionObserver' in window ? new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); } }),{threshold:.12,rootMargin:'0px 0px -8% 0px'}) : null;
+document.querySelectorAll('[data-reveal]').forEach(el=>io?io.observe(el):el.classList.add('is-in'));
 
 pintarTurnos(); pintarNoticias();
 // Turnos, noticias y datos del centro: se editan desde el panel de la app de menús
